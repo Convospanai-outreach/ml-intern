@@ -8,16 +8,16 @@ dependencies = [
     # Core dependencies
     "datasets>=4.4.1",
     "pydantic>=2.12.3",
-    "python-dotenv>=1.2.1",
+    "python-dotenv>=1.2.2",
     # Agent runtime dependencies
     "requests>=2.33.0",
-    "litellm>=1.83.0",
+    "litellm>=1.84.0",
     "huggingface-hub>=1.0.1",
     "fastmcp>=3.2.0",
     "prompt-toolkit>=3.0.0",
     "thefuzz>=0.22.1",
     "rich>=13.0.0",
-    "nbconvert>=7.16.6",
+    "nbconvert>=7.17.1",
     "nbformat>=5.10.4",
     "whoosh>=2.7.4",
     # Web backend dependencies
@@ -39,7 +39,7 @@ eval = [
 
 # Development and testing dependencies
 dev = [
-    "pytest>=9.0.2",
+    "pytest>=9.0.3",
 ]
 
 # All dependencies (eval + dev)
